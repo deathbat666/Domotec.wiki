@@ -1,1 +1,2 @@
 5 Interfaces existentes
+La interfaz de usuario de tu app es todo aquello que el usuario puede ver y todo aquello con lo que este puede interactuar. Android ofrece una variedad de componentes de IU previamente compilados, como objetos de diseño estructurados y controles de IU que te permiten compilar la interfaz gráfica de usuario para tu app. Android también ofrece otros módulos de IU para interfaces especiales, como diálogos, notificaciones y menús.
